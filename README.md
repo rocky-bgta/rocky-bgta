@@ -1,7 +1,7 @@
 <div align="center">
 
 # Hi, I'm Md. Nazmus Salahin Rocky 👋
-### Senior / Lead Java Backend Engineer
+### Senior / Lead Software Engineer
 
 **14+ years in software engineering · 11+ years in Java backend development**
 
