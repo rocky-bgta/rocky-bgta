@@ -1,9 +1,9 @@
 <div align="center">
 
 # Hi, I'm Md. Nazmus Salahin Rocky 👋
-### Senior / Lead Software Engineer
+### Senior / Lead Software Engineer | Software Architect
 
-**14+ years in software engineering · 11+ years in Java backend development**
+**14+ years in software engineering · 11+ years in backend development**
 
 Building reliable backend systems, microservices, and event-driven applications.
 
@@ -15,20 +15,27 @@ Building reliable backend systems, microservices, and event-driven applications.
 
 ## 👨‍💻 About Me
 
-I'm a backend engineer based in Bangladesh, with experience designing, modernizing, and delivering enterprise software across banking, ERP, security, and other business domains.
+I'm a software engineer and architect based in Bangladesh, with experience designing, modernizing, and delivering enterprise software across banking, ERP, cybersecurity, AI platforms, and other business domains. I work across Go, Java, Node.js, and Python, choosing technologies based on system requirements.
 
-- 🔧 Java, Spring Boot, REST APIs, microservices, and distributed systems
+- 🔧 Backend development with Go, Java, Node.js, and Python; REST APIs, gRPC, microservices, and distributed systems
 - 📨 Event-driven workflows with Kafka, RabbitMQ, and Saga patterns
 - 🔐 Spring Security, OAuth2, OIDC, and JWT
-- ☁️ AWS ECS/Fargate, Docker, CI/CD, and cloud deployments
+- ☁️ AWS ECS/Fargate, Docker, Kubernetes, Helm, Argo CD, CI/CD, and cloud deployments
 - 🧭 Architecture decisions, technical mentoring, and engineering leadership
 - 🧪 Automated testing, code quality, and legacy modernization
 
 ## 🛠️ Tech Stack
 
-**Backend & Architecture**
+**Languages & Runtimes**
+
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+**Backend & Architecture**
+
+![gRPC](https://img.shields.io/badge/gRPC-244C5A?style=for-the-badge)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
 ![Microservices](https://img.shields.io/badge/Microservices-333333?style=for-the-badge)
@@ -45,6 +52,10 @@ I'm a backend engineer based in Bangladesh, with experience designing, modernizi
 
 **Cloud, Delivery & Testing**
 
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Helm](https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white)
+![Argo CD](https://img.shields.io/badge/Argo_CD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white)
+
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
@@ -56,7 +67,7 @@ I'm a backend engineer based in Bangladesh, with experience designing, modernizi
 | Role | Organization | Focus |
 |---|---|---|
 | Senior Backend Developer | Aspire Technologies | Java/Spring Boot reporting APIs |
-| Principal Software Engineer | Kazsoft Ltd | Java modernization, architecture, AI middleware team leadership |
+| Principal Software Engineer | Kazsoft Ltd | Java modernization, Go-based AI middleware, architecture and team leadership |
 | Software Architect | Line Reflection Ltd | Microservices foundation, security, AWS ECS/Fargate |
 | Senior Software Engineer | Cashe Alliance Ltd | Banking payment integrations and Spring Boot services |
 | Senior Software Engineer | RHB Bank Berhad | Banking systems, automated testing, batch processing |
